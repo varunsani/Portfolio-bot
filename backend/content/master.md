@@ -127,209 +127,263 @@ Everything under the hood: Languages, frameworks, databases and the toolkit that
 **Source:** portfolio  |  **Anchor:** #experience
 **URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
 
-Time on track so far: One internship, two very different problems and a healthy respect for messy data.
+Time on track so far: A research stint that became a published paper, an internship, and a healthy respect for messy data.
 
 ---
 
-### Chunk 15  —  Experience — Machine Learning Engineer Intern
-**Title:** Experience — Machine Learning Engineer Intern
-**Source:** portfolio  |  **Anchor:** #experience
-**URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
+### Chunk 15  —  Research — Researcher | IIT Palakkad
+**Title:** Research — Researcher | IIT Palakkad
+**Source:** portfolio  |  **Anchor:** #research
+**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
 
-Machine Learning Engineer Intern: Two parallel briefs, same toolkit: work out who's about to leave, and price the risk of who might default. I ran both end to end, from a spreadsheet of raw numbers to a model I'd actually trust. The first brief was employee attrition
-
----
-
-### Chunk 16  —  Experience — Machine Learning Engineer Intern
-**Title:** Experience — Machine Learning Engineer Intern
-**Source:** portfolio  |  **Anchor:** #experience
-**URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
-
-Machine Learning Engineer Intern: aw numbers to a model I'd actually trust. The first brief was employee attrition HR loses real money every time someone leaves unexpectedly, in recruiting costs, lost productivity, and institutional knowledge walking out the door, so the question was whether the signals already sitting in HR data, tenure, satisfaction scores, overtime, promotions, could actually flag who's at risk before they hand in notice
+Researcher | IIT Palakkad: Aug 2024 – Present | Co-author · ICTCS 2025 · Graph Theory · Combinatorics · Probabilistic Methods Started as my B.Tech thesis and turned into a published paper and a second, bigger one
 
 ---
 
-### Chunk 17  —  Experience — Machine Learning Engineer Intern
-**Title:** Experience — Machine Learning Engineer Intern
-**Source:** portfolio  |  **Anchor:** #experience
-**URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
+### Chunk 16  —  Research — Researcher | IIT Palakkad
+**Title:** Research — Researcher | IIT Palakkad
+**Source:** portfolio  |  **Anchor:** #research
+**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
 
-Machine Learning Engineer Intern: ertime, promotions, could actually flag who's at risk before they hand in notice The second was loan default risk in peer-to-peer lending, where individual lenders fund individual borrowers directly with no bank absorbing the risk in between, so the platform needed to price that risk accurately from a borrower's profile alone, not guess at it after the fact
-
----
-
-### Chunk 18  —  Experience — Machine Learning Engineer Intern
-**Title:** Experience — Machine Learning Engineer Intern
-**Source:** portfolio  |  **Anchor:** #experience
-**URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
-
-Machine Learning Engineer Intern:  risk accurately from a borrower's profile alone, not guess at it after the fact Built classification pipelines across Logistic Regression, Decision Tree, Random Forest, XGBoost and a 3-layer Neural Network to predict employee attrition on a 15,000-row, 40-feature HR dataset
+Researcher | IIT Palakkad: d as my B.Tech thesis and turned into a published paper and a second, bigger one The question: where do you place transmitters, sensors or facilities so an entire network is covered at minimum cost, and how close can a cheap lower bound get to the true answer? Two quantities sit on opposite sides of this problem: the broadcast domination number γ b , the cheapest way to cover every node, and the multipacking number mp , its dual lower bound
 
 ---
 
-### Chunk 19  —  Experience — Machine Learning Engineer Intern
-**Title:** Experience — Machine Learning Engineer Intern
-**Source:** portfolio  |  **Anchor:** #experience
-**URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
+### Chunk 17  —  Research — Researcher | IIT Palakkad
+**Title:** Research — Researcher | IIT Palakkad
+**Source:** portfolio  |  **Anchor:** #research
+**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
 
-Machine Learning Engineer Intern: ral Network to predict employee attrition on a 15,000-row, 40-feature HR dataset None of the five were the obvious winner going in, so I benchmarked all of them, then pushed the best performer from ~72% to ~85% accuracy and 0.68 to ~0.82 F1 through hyperparameter tuning and threshold optimization
-
----
-
-### Chunk 20  —  Experience — Machine Learning Engineer Intern
-**Title:** Experience — Machine Learning Engineer Intern
-**Source:** portfolio  |  **Anchor:** #experience
-**URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
-
-Machine Learning Engineer Intern: cy and 0.68 to ~0.82 F1 through hyperparameter tuning and threshold optimization Developed regression ensembles for loan default risk in the online P2P lending market on a 10,000-row, 60-feature dataset, cutting RMSE by ~18% via feature selection, stacking and weighted averaging, validated through 5-fold cross-validation across RMSE, MAE and R², so the number wasn't just a lucky split
+Researcher | IIT Palakkad: t way to cover every node, and the multipacking number mp , its dual lower bound It is known that mp ( G ) ≤ γ b ( G ) ≤ 2 mp ( G ) + 3, and a 2019 conjecture says the 2 is the true constant. That constant can only be tight if some infinite family of connected graphs actually reaches a ratio of 2, and nobody had found one. The brief we set ourselves was to find it. Hypercubes (published, ICTCS 2025, Pescara, Italy)
 
 ---
 
-### Chunk 21  —  Experience — Machine Learning Engineer Intern
-**Title:** Experience — Machine Learning Engineer Intern
-**Source:** portfolio  |  **Anchor:** #experience
-**URL:** https://varunsani.vercel.app/#experience  |  **Project ID:** none
+### Chunk 18  —  Research — Researcher | IIT Palakkad
+**Title:** Research — Researcher | IIT Palakkad
+**Source:** portfolio  |  **Anchor:** #research
+**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
 
-Machine Learning Engineer Intern: ross-validation across RMSE, MAE and R², so the number wasn't just a lucky split Ran end-to-end preprocessing: median/mode imputation for 12% missing values, SMOTE for a 15% minority class and StandardScaler normalization, then engineered 8 interaction features for the attrition model that alone contributed a 5% lift in F1 score, the kind of gain that only shows up once you stop trusting the raw columns. View certificate · purple sector →
+Researcher | IIT Palakkad: set ourselves was to find it. Hypercubes (published, ICTCS 2025, Pescara, Italy) Pinned down the multipacking number of the n -dimensional hypercube Q n between ⌊ n /2⌋ and n /2 + 6√(2 n ), using a recursive construction for the lower bound and Spencer's discrepancy theorem for the upper bound. Since γ b ( Q n ) / mp ( Q n ) → 2, hypercubes became the first known infinite family of connected graphs to approach the conjectured ratio, a search open since 2019
 
 ---
 
-### Chunk 22  —  Projects — Fresh off the lift
+### Chunk 19  —  Research — Researcher | IIT Palakkad
+**Title:** Research — Researcher | IIT Palakkad
+**Source:** portfolio  |  **Anchor:** #research
+**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
+
+Researcher | IIT Palakkad:  of connected graphs to approach the conjectured ratio, a search open since 2019 Hamming graphs (extended paper, in preparation for journal submission). Generalised the recursive construction from hypercubes to every Hamming graph H ( n , q ), the Cartesian product of n copies of K q , and proved ⌊ n ( q −1)/ q ⌋ ≤ mp ( H ( n , q )) < n ( q −1)/ q + √( n ln( n +1)/2)
+
+---
+
+### Chunk 20  —  Research — Researcher | IIT Palakkad
+**Title:** Research — Researcher | IIT Palakkad
+**Source:** portfolio  |  **Anchor:** #research
+**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
+
+Researcher | IIT Palakkad: d proved ⌊ n ( q −1)/ q ⌋ ≤ mp ( H ( n , q )) < n ( q −1)/ q + √( n ln( n +1)/2) The upper bound comes from a probabilistic argument using Hoeffding's inequality, and together with the known value of γ b it verifies the conjecture across the entire family. Settled the small cases exactly ( mp ( H ( n , q )) = n −1 for n ≤ q +1) and showed that, for connected graphs, the limsup of γ b / mp is exactly 2
+
+---
+
+### Chunk 21  —  Research — Researcher | IIT Palakkad
+**Title:** Research — Researcher | IIT Palakkad
+**Source:** portfolio  |  **Anchor:** #research
+**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
+
+Researcher | IIT Palakkad: q +1) and showed that, for connected graphs, the limsup of γ b / mp is exactly 2 Getting there meant a year of constructions that looked promising, only to break when we tried to extend them to the next dimension. Proof, like a good qualifying lap, mostly happens in the small corrections you make after you've already committed to the line. Co-authored with faculty at IIT Palakkad and SRM Institute of Science and Technology. Read the paper · DRS wide open → ORCID · fast lap ↗
+
+---
+
+### Chunk 22  —  Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Title:** Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Source:** portfolio  |  **Anchor:** #internship
+**URL:** https://varunsani.vercel.app/#internship  |  **Project ID:** none
+
+Machine Learning Engineer Intern | Technocolabs Softwares Inc.: Jun to Jul 2024 · Remote | Python · Scikit-learn  · XGBoost  · Feature Engineering · Ensemble Stacking Two parallel briefs, same toolkit: work out who's about to leave, and price the risk of who might default. I ran both end to end, from a spreadsheet of raw numbers to a model I'd actually trust. The first brief was employee attrition
+
+---
+
+### Chunk 23  —  Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Title:** Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Source:** portfolio  |  **Anchor:** #internship
+**URL:** https://varunsani.vercel.app/#internship  |  **Project ID:** none
+
+Machine Learning Engineer Intern | Technocolabs Softwares Inc.: aw numbers to a model I'd actually trust. The first brief was employee attrition HR loses real money every time someone leaves unexpectedly, in recruiting costs, lost productivity, and institutional knowledge walking out the door, so the question was whether the signals already sitting in HR data, tenure, satisfaction scores, overtime, promotions, could actually flag who's at risk before they hand in notice
+
+---
+
+### Chunk 24  —  Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Title:** Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Source:** portfolio  |  **Anchor:** #internship
+**URL:** https://varunsani.vercel.app/#internship  |  **Project ID:** none
+
+Machine Learning Engineer Intern | Technocolabs Softwares Inc.: ertime, promotions, could actually flag who's at risk before they hand in notice The second was loan default risk in peer-to-peer lending, where individual lenders fund individual borrowers directly with no bank absorbing the risk in between, so the platform needed to price that risk accurately from a borrower's profile alone, not guess at it after the fact
+
+---
+
+### Chunk 25  —  Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Title:** Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Source:** portfolio  |  **Anchor:** #internship
+**URL:** https://varunsani.vercel.app/#internship  |  **Project ID:** none
+
+Machine Learning Engineer Intern | Technocolabs Softwares Inc.:  risk accurately from a borrower's profile alone, not guess at it after the fact Built classification pipelines across Logistic Regression, Decision Tree, Random Forest, XGBoost and a 3-layer Neural Network to predict employee attrition on a 15,000-row, 40-feature HR dataset. None of the five were the obvious winner going in, so I benchmarked all of them, then pushed the best performer's F1 from 0.35 to ~0.62 through hyperparameter tuning and threshold optimization
+
+---
+
+### Chunk 26  —  Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Title:** Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Source:** portfolio  |  **Anchor:** #internship
+**URL:** https://varunsani.vercel.app/#internship  |  **Project ID:** none
+
+Machine Learning Engineer Intern | Technocolabs Softwares Inc.: s F1 from 0.35 to ~0.62 through hyperparameter tuning and threshold optimization Developed regression ensembles for loan default risk in the online P2P lending market on a 10,000-row, 60-feature dataset, cutting RMSE by ~18% via feature selection, stacking and weighted averaging, validated through 5-fold cross-validation across RMSE, MAE and R², so the number wasn't just a lucky split
+
+---
+
+### Chunk 27  —  Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Title:** Internship — Machine Learning Engineer Intern | Technocolabs Softwares Inc.
+**Source:** portfolio  |  **Anchor:** #internship
+**URL:** https://varunsani.vercel.app/#internship  |  **Project ID:** none
+
+Machine Learning Engineer Intern | Technocolabs Softwares Inc.: ross-validation across RMSE, MAE and R², so the number wasn't just a lucky split Ran end-to-end preprocessing: median/mode imputation for 12% missing values, SMOTE for a 15% minority class and StandardScaler normalization, then engineered 8 interaction features for the attrition model that alone contributed a 5% lift in F1 score, the kind of gain that only shows up once you stop trusting the raw columns. View certificate · purple sector →
+
+---
+
+### Chunk 28  —  Projects — Fresh off the lift
 **Title:** Projects — Fresh off the lift
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Fresh off the lift: From a self-updating RAG pipeline to highly scalable async backends, every system is stress-tested against real edge cases. GitHub links are at the bottom of each write-up.
+Fresh off the lift: From a self-updating RAG pipeline to horizontally scalable async backends, every system is built around real edge cases. GitHub links are at the bottom of each write-up.
 
 ---
 
-### Chunk 23  —  Projects — Self-Updating RAG Portfolio Assistant
+### Chunk 29  —  Projects — Self-Updating RAG Portfolio Assistant
 **Title:** Projects — Self-Updating RAG Portfolio Assistant
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Self-Updating RAG Portfolio Assistant: A portfolio chatbot that never goes stale. It scrapes my live site, pulls my resume from Google Drive, and updates its own knowledge base automatically — so it always knows exactly what I'm working on. Most portfolio bots are hardcoded or require manual database updates
+Self-Updating RAG Portfolio Assistant: A portfolio chatbot that keeps itself up to date. It scrapes my live site, pulls my resume from Google Drive, and updates its own knowledge base automatically — so it always knows what I'm working on. Most portfolio bots are hardcoded or require manual database updates
 
 ---
 
-### Chunk 24  —  Projects — Self-Updating RAG Portfolio Assistant
+### Chunk 30  —  Projects — Self-Updating RAG Portfolio Assistant
 **Title:** Projects — Self-Updating RAG Portfolio Assistant
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Self-Updating RAG Portfolio Assistant: working on. Most portfolio bots are hardcoded or require manual database updates I built this one to be completely self-sufficient: a GitHub Actions workflow re-scrapes the live site and fetches the resume from Drive on a schedule, re-embeds the content, and swaps the knowledge base atomically in Postgres. The result is a production-grade RAG system that stays current without me touching a line of code
+Self-Updating RAG Portfolio Assistant: working on. Most portfolio bots are hardcoded or require manual database updates I built this one to be completely self-sufficient: GitHub Actions workflows re-scrape the live site every 6 hours (and right after every portfolio deploy), fetch the resume from Drive, re-embed the content, and swap the knowledge base atomically in Postgres. The result is a RAG system that stays current without me touching a line of code
 
 ---
 
-### Chunk 25  —  Projects — Self-Updating RAG Portfolio Assistant
+### Chunk 31  —  Projects — Self-Updating RAG Portfolio Assistant
 **Title:** Projects — Self-Updating RAG Portfolio Assistant
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Self-Updating RAG Portfolio Assistant: roduction-grade RAG system that stays current without me touching a line of code Combined dense vector search (70%) with BM25 keyword scoring (30%) and Maximum Marginal Relevance (MMR) re-ranking to handle both semantic questions and exact-match details like numbers and names, with a 0.3 similarity cutoff to block hallucinated answers on out-of-scope questions
+Self-Updating RAG Portfolio Assistant: The result is a RAG system that stays current without me touching a line of code Combined dense vector search with BM25 keyword scoring (weighted 75/25) and Maximum Marginal Relevance (MMR, λ = 0.65) re-ranking to handle both semantic questions and exact-match details like numbers and names, with a relevance gate (vector ≥ 0.28 or BM25 ≥ 0.35) that returns a fixed decline without calling the LLM when nothing qualifies, backed by a context-only system prompt
 
 ---
 
-### Chunk 26  —  Projects — Self-Updating RAG Portfolio Assistant
+### Chunk 32  —  Projects — Self-Updating RAG Portfolio Assistant
 **Title:** Projects — Self-Updating RAG Portfolio Assistant
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Self-Updating RAG Portfolio Assistant:  a 0.3 similarity cutoff to block hallucinated answers on out-of-scope questions Designed a zero-downtime reindexing pipeline: GitHub Actions fetch fresh resume and portfolio content, generate embeddings via Groq, and atomically swap the active vectors in Postgres only after verification, so the chatbot never sees a partial or empty database
+Self-Updating RAG Portfolio Assistant: t calling the LLM when nothing qualifies, backed by a context-only system prompt Designed a zero-downtime reindexing pipeline: GitHub Actions fetch fresh resume and portfolio content, embed it locally with Sentence-Transformers (all-MiniLM-L6-v2), and swap the active vectors inside a single Postgres transaction, so the chatbot never sees a half-written or empty index
 
 ---
 
-### Chunk 27  —  Projects — Self-Updating RAG Portfolio Assistant
+### Chunk 33  —  Projects — Self-Updating RAG Portfolio Assistant
 **Title:** Projects — Self-Updating RAG Portfolio Assistant
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Self-Updating RAG Portfolio Assistant: s only after verification, so the chatbot never sees a partial or empty database Shipped anchor-linked citations so users can jump directly to the source on the site, backed by 10-turn Redis session memory (6h TTL) and 30 req/min/IP rate limiting to prevent quota abuse. Deployed as a fully Dockerized FastAPI service on Railway with automatic resume ingestion from Google Drive, handling the large-file "virus scan" interstitial that normally breaks automated Drive downloads
+Self-Updating RAG Portfolio Assistant: le Postgres transaction, so the chatbot never sees a half-written or empty index Shipped anchor-linked citations so users can jump directly to the source on the site, backed by 10-turn Redis session memory (6h TTL) that resets only when the underlying content actually changes, and 30 req/min rate limiting to prevent quota abuse
 
 ---
 
-### Chunk 28  —  Projects — Self-Updating RAG Portfolio Assistant
+### Chunk 34  —  Projects — Self-Updating RAG Portfolio Assistant
 **Title:** Projects — Self-Updating RAG Portfolio Assistant
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Self-Updating RAG Portfolio Assistant: ge-file "virus scan" interstitial that normally breaks automated Drive downloads View on GitHub · overtake →
+Self-Updating RAG Portfolio Assistant: ng content actually changes, and 30 req/min rate limiting to prevent quota abuse Deployed as a fully Dockerized FastAPI service on Railway with automatic resume ingestion from Google Drive, handling the large-file "virus scan" interstitial that normally breaks automated Drive downloads. View on GitHub · overtake →
 
 ---
 
-### Chunk 29  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 35  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform: I built this to get rid of client-side polling entirely. The server should tell you when the weather turns, not the other way around. It's also where most of the async concepts I'd learned in isolation finally had to work together at once. Most weather apps make the client do all the work
+Real-Time Severe Weather Alerting Platform: I built this to get rid of client-side polling entirely. The server should tell you when the weather turns, not the other way around. It's also where most of the async concepts I'd learned in isolation finally had to work together at once. Most weather apps make the client do all the work
 
 ---
 
-### Chunk 30  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 36  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform:  had to work together at once. Most weather apps make the client do all the work The phone keeps asking the server "anything new?" every few minutes, which is slow, wasteful and doesn't scale once thousands of clients are polling independently
+Real-Time Severe Weather Alerting Platform:  had to work together at once. Most weather apps make the client do all the work The phone keeps asking the server "anything new?" every few minutes, which is slow, wasteful and doesn't scale once thousands of clients are polling independently
 
 ---
 
-### Chunk 31  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 37  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform: , wasteful and doesn't scale once thousands of clients are polling independently The brief I set myself was to invert that so the server knows the moment conditions turn severe and pushes that update to every subscribed client instantly, with nobody having to ask — and to keep that guarantee even if the client was offline when it happened
+Real-Time Severe Weather Alerting Platform: , wasteful and doesn't scale once thousands of clients are polling independently The brief I set myself was to invert that: one server-side poller checks each location every 5 minutes, and the moment a reading crosses a threshold, the alert is pushed to every subscribed client with nobody having to ask — and a client that was offline catches up on what it missed when it reconnects
 
 ---
 
-### Chunk 32  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 38  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform: ask — and to keep that guarantee even if the client was offline when it happened Replaced client-side polling with server-pushed alerts: a dedicated poller container queries the free Open-Meteo API for each subscribed location once per cycle and publishes classified conditions over Redis Pub/Sub, rounding coordinates to ~1.1km so nearby subscriptions share a single polled point
+Real-Time Severe Weather Alerting Platform:  — and a client that was offline catches up on what it missed when it reconnects Replaced client-side polling with server-pushed alerts: a dedicated poller container queries the free Open-Meteo API for each subscribed location once per 5-minute cycle and publishes classified conditions over Redis Pub/Sub, rounding coordinates to two decimal places (a ~1 km grid) so nearby subscriptions share a single polled point
 
 ---
 
-### Chunk 33  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 39  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform: unding coordinates to ~1.1km so nearby subscriptions share a single polled point Scaled live delivery horizontally across a three-channel Redis Pub/Sub design: each API replica forwards alerts only to its own locally-connected clients, while a second channel propagates subscription changes to an already-open socket on a *different* replica with no reconnect needed, and a third delivers per-user personalized alerts for subscribers running custom thresholds
+Real-Time Severe Weather Alerting Platform: ecimal places (a ~1 km grid) so nearby subscriptions share a single polled point Built live delivery to scale horizontally across a three-channel Redis Pub/Sub design: each API replica forwards alerts only to its own locally-connected clients, while a second channel propagates subscription changes to an already-open socket on a *different* replica with no reconnect needed, and a third delivers per-user personalized alerts for subscribers running custom thresholds
 
 ---
 
-### Chunk 34  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 40  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform:  delivers per-user personalized alerts for subscribers running custom thresholds Designed a severity engine with hand-tunable thresholds across four condition categories at three escalating tiers, with per-subscription overrides — so two people watching the same city can have genuinely different alert sensitivity for the same reading
+Real-Time Severe Weather Alerting Platform:  delivers per-user personalized alerts for subscribers running custom thresholds Designed a severity engine with hand-tunable thresholds across four condition categories at three escalating tiers, with per-subscription overrides — so two people watching the same city can have genuinely different alert sensitivity for the same reading
 
 ---
 
-### Chunk 35  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 41  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform: he same city can have genuinely different alert sensitivity for the same reading Added JWT-based auth (short-lived access tokens, Postgres-tracked refresh tokens, Redis-backed revocation blacklist) and server-side missed-alert catch-up, so a client that reconnects — or opens the UI fresh — recovers everything it missed while offline, plus per-user alert dismissal that persists across devices
+Real-Time Severe Weather Alerting Platform: he same city can have genuinely different alert sensitivity for the same reading Added JWT-based auth (short-lived access tokens, Postgres-tracked refresh tokens, Redis-backed revocation blacklist) and server-side missed-alert catch-up, so a client that reconnects — or opens the UI fresh — recovers up to 48 hours (50 most recent) of alerts it missed while offline, plus per-user alert dismissal that persists across devices
 
 ---
 
-### Chunk 36  —  Projects — Stormline — Real-Time Severe Weather Alerting Platform
-**Title:** Projects — Stormline — Real-Time Severe Weather Alerting Platform
+### Chunk 42  —  Projects — Real-Time Severe Weather Alerting Platform
+**Title:** Projects — Real-Time Severe Weather Alerting Platform
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
-Stormline — Real-Time Severe Weather Alerting Platform: missed while offline, plus per-user alert dismissal that persists across devices Wrote a 69-test pytest suite covering severity classification, connection-manager filtering, geocoding, the two-replica pub/sub fan-out, auth flows and an end-to-end WebSocket test — running entirely against SQLite and fakeredis, no live Postgres/Redis needed.
+Real-Time Severe Weather Alerting Platform: missed while offline, plus per-user alert dismissal that persists across devices Wrote a 69-test pytest suite covering severity classification, connection-manager filtering, geocoding, the two-replica pub/sub fan-out, auth flows and an end-to-end WebSocket test — running against SQLite and fakeredis, no live Postgres/Redis needed.
 
 ---
 
-### Chunk 37  —  Projects — URL Shortener
+### Chunk 43  —  Projects — URL Shortener
 **Title:** Projects — URL Shortener
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
@@ -338,7 +392,7 @@ URL Shortener: A deliberately over-engineered URL shortener, because the interes
 
 ---
 
-### Chunk 38  —  Projects — URL Shortener
+### Chunk 44  —  Projects — URL Shortener
 **Title:** Projects — URL Shortener
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
@@ -347,7 +401,7 @@ URL Shortener: g a URL is a solved problem, just a lookup table from a short cod
 
 ---
 
-### Chunk 39  —  Projects — URL Shortener
+### Chunk 45  —  Projects — URL Shortener
 **Title:** Projects — URL Shortener
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
@@ -356,7 +410,7 @@ URL Shortener:  load, rather than a toy version that only ever does the insert a
 
 ---
 
-### Chunk 40  —  Projects — URL Shortener
+### Chunk 46  —  Projects — URL Shortener
 **Title:** Projects — URL Shortener
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
@@ -365,66 +419,12 @@ URL Shortener: hort codes with bcrypt-hashed credentials in an ACID-compliant Po
 
 ---
 
-### Chunk 41  —  Projects — URL Shortener
+### Chunk 47  —  Projects — URL Shortener
 **Title:** Projects — URL Shortener
 **Source:** portfolio  |  **Anchor:** #projects
 **URL:** https://varunsani.vercel.app/#projects  |  **Project ID:** none
 
 URL Shortener:  across daily, weekly and monthly windows via non-blocking asynchronous counters Validated the whole flow manually in Postman before automating it, the full JWT lifecycle from login through access token, refresh and revocation, the rate limiter correctly returning a 429 on the 11th creation request within a minute and cache behavior staying consistent across repeated redirect calls to the same short code.
-
----
-
-### Chunk 42  —  Research — First podium
-**Title:** Research — First podium
-**Source:** portfolio  |  **Anchor:** #research
-**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
-
-First podium: A paper accepted at ICTCS 2025, Pescara . First submission, first result.
-
----
-
-### Chunk 43  —  Research — Multipacking in Hypercubes
-**Title:** Research — Multipacking in Hypercubes
-**Source:** portfolio  |  **Anchor:** #research
-**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
-
-Multipacking in Hypercubes: Undergraduate research into a six year old open question in combinatorics. I co-authored this alongside faculty at IIT Palakkad. The field had a conjecture that broadcast domination, the cheapest way to cover every node in a network from a few broadcasting stations, never costs more than twice a related lower-bound measure called the multipacking number
-
----
-
-### Chunk 44  —  Research — Multipacking in Hypercubes
-**Title:** Research — Multipacking in Hypercubes
-**Source:** portfolio  |  **Anchor:** #research
-**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
-
-Multipacking in Hypercubes: sts more than twice a related lower-bound measure called the multipacking number Nobody had proven it in general and nobody had even found a single example of a growing network where that ratio actually got close to 2, the thing that would show the conjectured bound couldn't be improved. The brief we set ourselves was to find one
-
----
-
-### Chunk 45  —  Research — Multipacking in Hypercubes
-**Title:** Research — Multipacking in Hypercubes
-**Source:** portfolio  |  **Anchor:** #research
-**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
-
-Multipacking in Hypercubes: njectured bound couldn't be improved. The brief we set ourselves was to find one Pinned down the multipacking number of the n -dimensional hypercube Q n to within a lower-order term, between ⌊ n /2⌋ and n /2 + O (√ n ), via a recursive construction that builds multipackings of larger hypercubes out of smaller ones
-
----
-
-### Chunk 46  —  Research — Multipacking in Hypercubes
-**Title:** Research — Multipacking in Hypercubes
-**Source:** portfolio  |  **Anchor:** #research
-**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
-
-Multipacking in Hypercubes:  construction that builds multipackings of larger hypercubes out of smaller ones Bounded the construction from above using Spencer's discrepancy theorem, a classic result usually applied to combinatorial set systems, repurposed here to cap how many points a hypercube multipacking can hold. Showed hypercubes are exactly the family the conjecture needed: γ b ( Q n ) / mp ( Q n ) → 2 as n grows, the first known infinite family of connected graphs to reach that ratio
-
----
-
-### Chunk 47  —  Research — Multipacking in Hypercubes
-**Title:** Research — Multipacking in Hypercubes
-**Source:** portfolio  |  **Anchor:** #research
-**URL:** https://varunsani.vercel.app/#research  |  **Project ID:** none
-
-Multipacking in Hypercubes: n grows, the first known infinite family of connected graphs to reach that ratio Getting there meant a year of constructions that looked promising, only to break when we tried to extend them to the next dimension. Proof, like a good qualifying lap, mostly happens in the small corrections you make after you've already committed to the line. Read the paper · DRS wide open → ORCID · fast lap ↗
 
 ---
 
@@ -4543,12 +4543,21 @@ FlaskDemo (written in Python)
 
 ---
 
-### Chunk 333  —  Experience
+### Chunk 333  —  Contact
+**Title:** ORCID
+**Source:** external_link  |  **Anchor:** #contact
+**URL:** https://orcid.org/0009-0001-4816-2119  |  **Project ID:** none
+
+(Referenced by Varun in 'Contact') ORCID record — Name on record: Varun Sani Registered works: Multipacking in Hypercubes Employment: Indian Institute of Technology Palakkad, Computer Science and Engineering (BTech Graduate or Alumni) [2021–present]
+
+---
+
+### Chunk 334  —  Internship
 **Title:** View certificate · purple sector →
-**Source:** external_link  |  **Anchor:** #experience
+**Source:** external_link  |  **Anchor:** #internship
 **URL:** https://drive.google.com/file/d/189W7YA8ieMVIF-pLQ5YEOP7R1dHGe52Q/view?usp=sharing  |  **Project ID:** none
 
-(Referenced by Varun in 'Experience') View certificate · purple sector →: INTERNSHIP
+(Referenced by Varun in 'Internship') View certificate · purple sector →: INTERNSHIP
 COMPLETION CERTIFICATE
 PRACHI PATEL
 Program Manager
@@ -4564,25 +4573,16 @@ Softwares Inc. T
 
 ---
 
-### Chunk 334  —  Experience
+### Chunk 335  —  Internship
 **Title:** View certificate · purple sector →
-**Source:** external_link  |  **Anchor:** #experience
+**Source:** external_link  |  **Anchor:** #internship
 **URL:** https://drive.google.com/file/d/189W7YA8ieMVIF-pLQ5YEOP7R1dHGe52Q/view?usp=sharing  |  **Project ID:** none
 
-(Referenced by Varun in 'Experience') View certificate · purple sector →: nding
+(Referenced by Varun in 'Internship') View certificate · purple sector →: nding
 performance toward Machine Learning projects.Technocolabs
 Softwares Inc. T Certificate ID: 0108202490242Date: 01-08-2024I n t e r n s h i p
 T r a i n e e
 TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
-
----
-
-### Chunk 335  —  Contact
-**Title:** ORCID
-**Source:** external_link  |  **Anchor:** #contact
-**URL:** https://orcid.org/0009-0001-4816-2119  |  **Project ID:** none
-
-(Referenced by Varun in 'Contact') ORCID record — Name on record: Varun Sani Registered works: Multipacking in Hypercubes Employment: Indian Institute of Technology Palakkad, Computer Science and Engineering (BTech Graduate or Alumni) [2021–present]
 
 ---
 
@@ -5446,7 +5446,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,160 ratings 29,152 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
+(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,163 ratings 29,153 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
 
 ---
 
@@ -5518,7 +5518,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,160 ratings 29,152 reviews 5 stars 202,884 (34%) 4 stars 217,092 (37%) 3 stars 113,661 (19%) 2 stars 34,590 (5%) 1 star 14,933 (2%) Search review text Filters Displaying 1 - 30 of 29,070 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
+(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,163 ratings 29,153 reviews 5 stars 202,884 (34%) 4 stars 217,094 (37%) 3 stars 113,662 (19%) 2 stars 34,590 (5%) 1 star 14,933 (2%) Search review text Filters Displaying 1 - 30 of 29,071 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
 
 ---
 
