@@ -5449,7 +5449,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.rijksmuseum.nl/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Rijksmuseum: t FOUNDER MAIN PARTNERS Rijksmuseum Visit the highlights. Book your ticket today Home of The Night Watch, Home of The Milkmaid, Home of Dutch Masterpieces OPEN TODAY Families and children Explore the museum together Free entrance up to 18 years Willem de Kooning at work till 17 January 2027 Now on view Festive gift ideas Available now in the Rijksmuseum Shop In the Rijksmuseum Print Cabinets: Magdalena de Passe till 31 May 2027 Now on view
+(Referenced by Varun in 'Beyond') Rijksmuseum: t FOUNDER MAIN PARTNERS Rijksmuseum Visit the highlights. Book your ticket today Home of The Night Watch, Home of The Milkmaid, Home of Dutch Masterpieces OPEN TODAY Families and children Explore the museum together Free entrance up to 18 years Willem de Kooning at work till 17 January 2027 Now on view Festive gift ideas Available now in the Rijksmuseum Shop Discover the collection Rembrandt van Rijn Artist Johannes Vermeer Artist Vincent van Gogh Artist Thérèse Schwartze Artist The dolls' house of Petronella Oortman Artwork 'Isabella' Historical figure Shiva Nataraja Artwork Still lifes Genre Maria van Oosterwijck Artist Delftware Special collection Ed van der Elsken Artist Document Netherlands: New Energy till 17 January 2027 Now on view In the Rijksmuseum print cabinets till 31 May 2027 Now on view Support the Rijksmuseum Together for art and history
 
 ---
 
@@ -5458,7 +5458,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,170 ratings 29,153 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
+(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,193 ratings 29,156 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
 
 ---
 
@@ -5530,7 +5530,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,170 ratings 29,153 reviews 5 stars 202,888 (34%) 4 stars 217,096 (37%) 3 stars 113,663 (19%) 2 stars 34,590 (5%) 1 star 14,933 (2%) Search review text Filters Displaying 1 - 30 of 29,071 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
+(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,193 ratings 29,156 reviews 5 stars 202,898 (34%) 4 stars 217,104 (37%) 3 stars 113,668 (19%) 2 stars 34,590 (5%) 1 star 14,933 (2%) Search review text Filters Displaying 1 - 30 of 29,074 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
 
 ---
 
