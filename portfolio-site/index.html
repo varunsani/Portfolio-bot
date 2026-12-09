@@ -266,6 +266,10 @@
   .tl-role ul{ list-style:none; }
   .tl-role li{ position:relative; padding-left:20px; color:var(--text-dim); font-size:14px; margin-bottom:10px; }
   .tl-role li::before{ content:"→"; position:absolute; left:0; color:var(--red); }
+  /* research entry inside Experience: header-safe anchor target + label */
+  #research, #internship{ scroll-margin-top: 90px; }
+  .tl-tag{ display:inline-flex; align-items:center; gap:8px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--red); margin-bottom:10px; }
+  .tl-tag::before{ content:""; width:10px; height:10px; background-image: repeating-conic-gradient(#fff 0% 25%, #000 0% 50%); background-size:5px 5px; border-radius:2px; opacity:0.9; }
 
   /* projects */
   .proj-grid{ display:flex; flex-direction:column; gap:20px; }
@@ -704,9 +708,9 @@
     <div class="navlinks" id="navLinks">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
+      <a href="#experience">Experience / Research</a>
+      <!-- <a href="#research">Research</a> -->
       <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
       <a href="#beyond">Interests</a>
       <a href="#contact">Contact</a>
       <a href="https://drive.google.com/file/d/1JjJZtAeLVnRYEXLAK_Xa-_nOhYypzAFn/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a>
@@ -982,7 +986,7 @@
     </div>
   </div>
 
-<!-- ================= EXPERIENCE ================= -->
+<!-- ================= EXPERIENCE (research + internship) ================= -->
   <section id="experience">
     <div class="wrap reveal">
       <div class="section-head">
@@ -990,19 +994,48 @@
           <div class="eyebrow"><span class="flag"></span> Race Stints</div>
           <h2>Time on track so far</h2>
         </div>
-        <p>One internship, two very different problems and a healthy respect for messy data.</p>
+        <p>A research stint that became a published paper, an internship, and a healthy respect for messy data.</p>
       </div>
 
-      <div class="tl-item">
-        <div class="paper-badge mono">Jun to Jul 2024 · Remote</div>
+      <!-- ===== RESEARCH ===== -->
+      <div class="tl-item" id="research">
+        <div class="paper-badge mono">Aug 2024 &ndash; Present</div>
         <div class="tl-role">
-          <h4>Machine Learning Engineer Intern</h4>
-          <span class="tl-org">Technocolabs Softwares Inc.</span>
+          <span class="tl-tag">Research</span>
+          <h4>Researcher | IIT Palakkad  </h4>
+          <span class="tl-org"> Co-author &middot; ICTCS 2025 &middot; Graph Theory &middot; Combinatorics &middot; Probabilistic Methods</span>
+          <p class="lead">Started as my B.Tech thesis and turned into a published paper and a second, bigger one. The question: where do you place transmitters, sensors or facilities so an entire network is covered at minimum cost, and how close can a cheap lower bound get to the true answer?</p>
+
+          <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">Two quantities sit on opposite sides of this problem: the broadcast domination number <em>&gamma;<sub>b</sub></em>, the cheapest way to cover every node, and the multipacking number <em>mp</em>, its dual lower bound. It is known that <em>mp</em>(<em>G</em>)&nbsp;&le;&nbsp;<em>&gamma;<sub>b</sub></em>(<em>G</em>)&nbsp;&le;&nbsp;2<em>mp</em>(<em>G</em>)&nbsp;+&nbsp;3, and a 2019 conjecture says the 2 is the true constant. That constant can only be tight if some infinite family of <em>connected</em> graphs actually reaches a ratio of 2, and nobody had found one. The brief we set ourselves was to find it.</p>
+
+          <ul>
+            <li><strong>Hypercubes (published, ICTCS 2025, Pescara, Italy).</strong> Pinned down the multipacking number of the <em>n</em>-dimensional hypercube <em>Q<sub>n</sub></em> between &lfloor;<em>n</em>/2&rfloor; and <em>n</em>/2&nbsp;+&nbsp;6&radic;(2<em>n</em>), using a recursive construction for the lower bound and Spencer's discrepancy theorem for the upper bound. Since <em>&gamma;<sub>b</sub></em>(<em>Q<sub>n</sub></em>)&nbsp;/&nbsp;<em>mp</em>(<em>Q<sub>n</sub></em>) &rarr; 2, hypercubes became the first known infinite family of connected graphs to approach the conjectured ratio, a search open since 2019.</li>
+            <li><strong>Hamming graphs (extended paper, in preparation for journal submission).</strong> Generalised the recursive construction from hypercubes to every Hamming graph <em>H</em>(<em>n</em>,&nbsp;<em>q</em>), the Cartesian product of <em>n</em> copies of <em>K<sub>q</sub></em>, and proved &lfloor;<em>n</em>(<em>q</em>&minus;1)/<em>q</em>&rfloor; &le; <em>mp</em>(<em>H</em>(<em>n</em>,&nbsp;<em>q</em>)) &lt; <em>n</em>(<em>q</em>&minus;1)/<em>q</em> + &radic;(<em>n</em>&nbsp;ln(<em>n</em>+1)/2). The upper bound comes from a probabilistic argument using Hoeffding's inequality, and together with the known value of <em>&gamma;<sub>b</sub></em> it verifies the conjecture across the entire family.</li>
+            <li>Settled the small cases exactly (<em>mp</em>(<em>H</em>(<em>n</em>,&nbsp;<em>q</em>))&nbsp;=&nbsp;<em>n</em>&minus;1 for <em>n</em>&nbsp;&le;&nbsp;<em>q</em>+1) and showed that, for connected graphs, the limsup of <em>&gamma;<sub>b</sub></em>/<em>mp</em> is exactly 2.</li>
+          </ul>
+
+          <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">Getting there meant a year of constructions that looked promising, only to break when we tried to extend them to the next dimension. Proof, like a good qualifying lap, mostly happens in the small corrections you make after you've already committed to the line. Co-authored with faculty at IIT Palakkad and SRM Institute of Science and Technology.</p>
+
+          <div class="plinks" style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="proj-cta" href="https://ceur-ws.org/Vol-4039/paper19.pdf" target="_blank" rel="noopener">Read the paper &middot; DRS wide open &rarr;</a>
+            <a class="proj-cta" href="https://orcid.org/0009-0001-4816-2119" target="_blank" rel="noopener">ORCID &middot; fast lap &nearr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== INTERNSHIP ===== -->
+      <div class="tl-item" id="internship">
+        <div class="paper-badge mono">Jun to Jul 2024 &middot; Remote</div>
+        <div class="tl-role">
+          <h4>Machine Learning Engineer Intern | Technocolabs Softwares Inc. </h4>
+          <!-- <span class="tl-org">Technocolabs Softwares Inc.</span> -->
+          <span class="tl-org">Python &middot; Scikit-learn  &middot; XGBoost  &middot; Feature Engineering &middot; Ensemble Stacking</span>
           <p class="lead">Two parallel briefs, same toolkit: work out who's about to leave, and price the risk of who might default. I ran both end to end, from a spreadsheet of raw numbers to a model I'd actually trust.</p>
 
-          <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">The first brief was employee attrition. HR loses real money every time someone leaves unexpectedly, in recruiting costs, lost productivity, and institutional knowledge walking out the door, so the question was whether the signals already sitting in HR data, tenure, satisfaction scores, overtime, promotions, could actually flag who's at risk before they hand in notice. The second was loan default risk in peer-to-peer lending, where individual lenders fund individual borrowers directly with no bank absorbing the risk in between, so the platform needed to price that risk accurately from a borrower's profile alone, not guess at it after the fact.</p>          <ul>
-            <li>Built classification pipelines across Logistic Regression, Decision Tree, Random Forest, XGBoost and a 3-layer Neural Network to predict employee attrition on a 15,000-row, 40-feature HR dataset. None of the five were the obvious winner going in, so I benchmarked all of them, then pushed the best performer from ~72% to ~85% accuracy and 0.68 to ~0.82 F1 through hyperparameter tuning and threshold optimization.</li>
-            <li>Developed regression ensembles for loan default risk in the online P2P lending market on a 10,000-row, 60-feature dataset, cutting RMSE by ~18% via feature selection, stacking and weighted averaging, validated through 5-fold cross-validation across RMSE, MAE and R², so the number wasn't just a lucky split.</li>
+          <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">The first brief was employee attrition. HR loses real money every time someone leaves unexpectedly, in recruiting costs, lost productivity, and institutional knowledge walking out the door, so the question was whether the signals already sitting in HR data, tenure, satisfaction scores, overtime, promotions, could actually flag who's at risk before they hand in notice. The second was loan default risk in peer-to-peer lending, where individual lenders fund individual borrowers directly with no bank absorbing the risk in between, so the platform needed to price that risk accurately from a borrower's profile alone, not guess at it after the fact.</p>
+          <ul>
+            <li>Built classification pipelines across Logistic Regression, Decision Tree, Random Forest, XGBoost and a 3-layer Neural Network to predict employee attrition on a 15,000-row, 40-feature HR dataset. None of the five were the obvious winner going in, so I benchmarked all of them, then pushed the best performer's F1 from 0.35 to ~0.62 through hyperparameter tuning and threshold optimization.</li>
+            <li>Developed regression ensembles for loan default risk in the online P2P lending market on a 10,000-row, 60-feature dataset, cutting RMSE by ~18% via feature selection, stacking and weighted averaging, validated through 5-fold cross-validation across RMSE, MAE and R&sup2;, so the number wasn't just a lucky split.</li>
             <li>Ran end-to-end preprocessing: median/mode imputation for 12% missing values, SMOTE for a 15% minority class and StandardScaler normalization, then engineered 8 interaction features for the attrition model that alone contributed a 5% lift in F1 score, the kind of gain that only shows up once you stop trusting the raw columns.</li>
           </ul>
           <a class="proj-cta" href="https://drive.google.com/file/d/189W7YA8ieMVIF-pLQ5YEOP7R1dHGe52Q/view?usp=sharing" target="_blank" rel="noopener">View certificate &middot; purple sector &rarr;</a>
@@ -1039,7 +1072,7 @@
           <div class="eyebrow"><span class="flag"></span> The Garage</div>
           <h2>Fresh off the lift</h2>
         </div>
-        <p>From a self-updating RAG pipeline to highly scalable async backends, every system is stress-tested against real edge cases. GitHub links are at the bottom of each write-up.</p>
+        <p>From a self-updating RAG pipeline to horizontally scalable async backends, every system is built around real edge cases. GitHub links are at the bottom of each write-up.</p>
       </div>
 
       <div class="proj-grid">
@@ -1050,31 +1083,31 @@
             <span class="chip">Groq LLM</span><span class="chip">FastAPI</span><span class="chip">pgvector</span><span class="chip">Redis</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span>
           </div>
         </div>
-        <p class="lead">A portfolio chatbot that never goes stale. It scrapes my live site, pulls my resume from Google Drive, and updates its own knowledge base automatically — so it always knows exactly what I'm working on.</p>
-        <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">Most portfolio bots are hardcoded or require manual database updates. I built this one to be completely self-sufficient: a GitHub Actions workflow re-scrapes the live site and fetches the resume from Drive on a schedule, re-embeds the content, and swaps the knowledge base atomically in Postgres. The result is a production-grade RAG system that stays current without me touching a line of code.</p>
+        <p class="lead">A portfolio chatbot that keeps itself up to date. It scrapes my live site, pulls my resume from Google Drive, and updates its own knowledge base automatically — so it always knows what I'm working on.</p>
+        <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">Most portfolio bots are hardcoded or require manual database updates. I built this one to be completely self-sufficient: GitHub Actions workflows re-scrape the live site every 6 hours (and right after every portfolio deploy), fetch the resume from Drive, re-embed the content, and swap the knowledge base atomically in Postgres. The result is a RAG system that stays current without me touching a line of code.</p>
         <ul>
-          <li>Combined dense vector search (70%) with BM25 keyword scoring (30%) and Maximum Marginal Relevance (MMR) re-ranking to handle both semantic questions and exact-match details like numbers and names, with a 0.3 similarity cutoff to block hallucinated answers on out-of-scope questions.</li>
-          <li>Designed a zero-downtime reindexing pipeline: GitHub Actions fetch fresh resume and portfolio content, generate embeddings via Groq, and atomically swap the active vectors in Postgres only after verification, so the chatbot never sees a partial or empty database.</li>
-          <li>Shipped anchor-linked citations so users can jump directly to the source on the site, backed by 10-turn Redis session memory (6h TTL) and 30 req/min/IP rate limiting to prevent quota abuse.</li>
+          <li>Combined dense vector search with BM25 keyword scoring (weighted 75/25) and Maximum Marginal Relevance (MMR, λ = 0.65) re-ranking to handle both semantic questions and exact-match details like numbers and names, with a relevance gate (vector ≥ 0.28 or BM25 ≥ 0.35) that returns a fixed decline without calling the LLM when nothing qualifies, backed by a context-only system prompt.</li>
+          <li>Designed a zero-downtime reindexing pipeline: GitHub Actions fetch fresh resume and portfolio content, embed it locally with Sentence-Transformers (all-MiniLM-L6-v2), and swap the active vectors inside a single Postgres transaction, so the chatbot never sees a half-written or empty index.</li>
+          <li>Shipped anchor-linked citations so users can jump directly to the source on the site, backed by 10-turn Redis session memory (6h TTL) that resets only when the underlying content actually changes, and 30 req/min rate limiting to prevent quota abuse.</li>
           <li>Deployed as a fully Dockerized FastAPI service on Railway with automatic resume ingestion from Google Drive, handling the large-file "virus scan" interstitial that normally breaks automated Drive downloads.</li>
         </ul>
         <a class="proj-cta" href="https://github.com/varunsani/Portfolio-bot" target="_blank" rel="noopener">View on GitHub · overtake →</a>
       </div>
         <div class="proj">
           <div class="proj-top">
-            <h3>Stormline — Real-Time Severe Weather Alerting Platform</h3>
+            <h3>Real-Time Severe Weather Alerting Platform</h3>
             <div class="stack">
               <span class="chip">FastAPI</span><span class="chip">Redis Pub/Sub</span><span class="chip">WebSockets</span><span class="chip">PostgreSQL</span><span class="chip">JWT Auth</span><span class="chip">Docker</span><span class="chip">pytest</span>
             </div>
           </div>
           <p class="lead">I built this to get rid of client-side polling entirely. The server should tell you when the weather turns, not the other way around. It's also where most of the async concepts I'd learned in isolation finally had to work together at once.</p>
-          <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">Most weather apps make the client do all the work. The phone keeps asking the server "anything new?" every few minutes, which is slow, wasteful and doesn't scale once thousands of clients are polling independently. The brief I set myself was to invert that so the server knows the moment conditions turn severe and pushes that update to every subscribed client instantly, with nobody having to ask — and to keep that guarantee even if the client was offline when it happened.</p>
+          <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">Most weather apps make the client do all the work. The phone keeps asking the server "anything new?" every few minutes, which is slow, wasteful and doesn't scale once thousands of clients are polling independently. The brief I set myself was to invert that: one server-side poller checks each location every 5 minutes, and the moment a reading crosses a threshold, the alert is pushed to every subscribed client with nobody having to ask — and a client that was offline catches up on what it missed when it reconnects.</p>
           <ul>
-            <li>Replaced client-side polling with server-pushed alerts: a dedicated poller container queries the free Open-Meteo API for each subscribed location once per cycle and publishes classified conditions over Redis Pub/Sub, rounding coordinates to ~1.1km so nearby subscriptions share a single polled point.</li>
-            <li>Scaled live delivery horizontally across a three-channel Redis Pub/Sub design: each API replica forwards alerts only to its own locally-connected clients, while a second channel propagates subscription changes to an already-open socket on a *different* replica with no reconnect needed, and a third delivers per-user personalized alerts for subscribers running custom thresholds.</li>
+            <li>Replaced client-side polling with server-pushed alerts: a dedicated poller container queries the free Open-Meteo API for each subscribed location once per 5-minute cycle and publishes classified conditions over Redis Pub/Sub, rounding coordinates to two decimal places (a ~1 km grid) so nearby subscriptions share a single polled point.</li>
+            <li>Built live delivery to scale horizontally across a three-channel Redis Pub/Sub design: each API replica forwards alerts only to its own locally-connected clients, while a second channel propagates subscription changes to an already-open socket on a *different* replica with no reconnect needed, and a third delivers per-user personalized alerts for subscribers running custom thresholds.</li>
             <li>Designed a severity engine with hand-tunable thresholds across four condition categories at three escalating tiers, with per-subscription overrides — so two people watching the same city can have genuinely different alert sensitivity for the same reading.</li>
-            <li>Added JWT-based auth (short-lived access tokens, Postgres-tracked refresh tokens, Redis-backed revocation blacklist) and server-side missed-alert catch-up, so a client that reconnects — or opens the UI fresh — recovers everything it missed while offline, plus per-user alert dismissal that persists across devices.</li>
-            <li>Wrote a 69-test pytest suite covering severity classification, connection-manager filtering, geocoding, the two-replica pub/sub fan-out, auth flows and an end-to-end WebSocket test — running entirely against SQLite and fakeredis, no live Postgres/Redis needed.</li>
+            <li>Added JWT-based auth (short-lived access tokens, Postgres-tracked refresh tokens, Redis-backed revocation blacklist) and server-side missed-alert catch-up, so a client that reconnects — or opens the UI fresh — recovers up to 48 hours (50 most recent) of alerts it missed while offline, plus per-user alert dismissal that persists across devices.</li>
+            <li>Wrote a 69-test pytest suite covering severity classification, connection-manager filtering, geocoding, the two-replica pub/sub fan-out, auth flows and an end-to-end WebSocket test — running against SQLite and fakeredis, no live Postgres/Redis needed.</li>
           </ul>
           <a class="proj-cta" href="https://github.com/varunsani/Stormline-Weather-Alerting-Service" target="_blank" rel="noopener">View on GitHub · overtake →</a>
         </div>
@@ -1095,60 +1128,6 @@
             <li>Validated the whole flow manually in Postman before automating it, the full JWT lifecycle from login through access token, refresh and revocation, the rate limiter correctly returning a 429 on the 11th creation request within a minute and cache behavior staying consistent across repeated redirect calls to the same short code.</li>
           </ul>
           <a class="proj-cta" href="https://github.com/varunsani/UrlShortener" target="_blank" rel="noopener">View on GitHub · overtake →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="rule-line wrap">
-
-  <div class="flag-track" aria-hidden="true">
-    <div class="flag-strip"></div>
-    <div class="f1-car">
-      <svg viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg">
-              <rect x="2" y="18" width="6" height="24" rx="1.5" fill="#e10600"/>
-              <rect x="0" y="16" width="16" height="4" rx="1" fill="#e10600"/>
-              <rect x="0" y="40" width="16" height="4" rx="1" fill="#e10600"/>
-              <path d="M14,44 L36,44 Q40,30 58,27 L128,25 Q150,25 160,34 L182,37 Q196,37 202,44 L202,48 L14,48 Z" fill="#e10600"/>
-              <path d="M202,44 L216,42 L216,46 L202,48 Z" fill="#e10600"/>
-              <path d="M76,27 Q86,12 104,12 Q118,12 123,25 L76,27 Z" fill="#c40500"/>
-              <rect x="196" y="46" width="18" height="4" rx="1" fill="#e10600"/>
-              <circle cx="50" cy="50" r="11" fill="#0a0a0a"/>
-              <circle cx="50" cy="50" r="4.5" fill="#2b2b2b"/>
-              <circle cx="160" cy="50" r="11" fill="#0a0a0a"/>
-              <circle cx="160" cy="50" r="4.5" fill="#2b2b2b"/>
-            </svg>
-    </div>
-  </div>
-
-<!-- ================= RESEARCH ================= -->
-  <section id="research">
-    <div class="wrap reveal">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow"><span class="flag"></span> The Wind Tunnel</div>
-          <h2>First podium</h2>
-        </div>
-        <p>A paper accepted at ICTCS 2025, Pescara . First submission, first result.</p>
-      </div>
-      <div class="paper">
-        <div class="paper-badge mono">ICTCS 2025 · Pescara, Italy</div>
-        <div>
-          <h3>Multipacking in Hypercubes</h3>
-          <p class="lead">Undergraduate research into a six year old open question in combinatorics. I co-authored this alongside faculty at IIT Palakkad.</p>
-          <p style="color:var(--text-dim); font-size:14.5px; margin:0 0 16px; max-width:760px;">The field had a conjecture that broadcast domination, the cheapest way to cover every node in a network from a few broadcasting stations, never costs more than twice a related lower-bound measure called the multipacking number. Nobody had proven it in general and nobody had even found a single example of a growing network where that ratio actually got close to 2, the thing that would show the conjectured bound couldn't be improved. The brief we set ourselves was to find one.</p>
-
-          <ul>
-            <li>Pinned down the multipacking number of the <em>n</em>-dimensional hypercube <em>Q<sub>n</sub></em> to within a lower-order term, between &lfloor;<em>n</em>/2&rfloor; and <em>n</em>/2&nbsp;+&nbsp;<em>O</em>(&radic;<em>n</em>), via a recursive construction that builds multipackings of larger hypercubes out of smaller ones.</li>
-            <li>Bounded the construction from above using Spencer's discrepancy theorem, a classic result usually applied to combinatorial set systems, repurposed here to cap how many points a hypercube multipacking can hold.</li>
-            <li>Showed hypercubes are exactly the family the conjecture needed: <em>&gamma;<sub>b</sub></em>(<em>Q<sub>n</sub></em>)&nbsp;/&nbsp;<em>mp</em>(<em>Q<sub>n</sub></em>) &rarr; 2 as <em>n</em> grows, the first known infinite family of connected graphs to reach that ratio.</li>
-          </ul>
-          <p>Getting there meant a year of constructions that looked promising, only to break when we tried to extend them to the next dimension. Proof, like a good qualifying lap, mostly happens in the small corrections you make after you've already committed to the line.</p>
-          <span class="venue">Aug 2024 to Jul 2025</span>
-          <div class="plinks">
-            <a class="proj-cta" href="https://ceur-ws.org/Vol-4039/paper19.pdf" target="_blank" rel="noopener">Read the paper · DRS wide open →</a>
-            <a class="proj-cta" href="https://orcid.org/0009-0001-4816-2119" target="_blank" rel="noopener">ORCID · fast lap ↗</a>
-          </div>
         </div>
       </div>
     </div>
@@ -1575,7 +1554,7 @@ window.RACE_ENGINEER_API_URL = "https://portfolio-bot-production-0413.up.railway
             "button",
             {
               class: "re-citation-chip",
-              onclick: () => this.scrollToAnchor(c.anchor),
+              onclick: () => (c.anchor ? this.scrollToAnchor(c.anchor) : window.open(c.url, "_blank", "noopener")),
             },
             "📍 " + c.text
           );
