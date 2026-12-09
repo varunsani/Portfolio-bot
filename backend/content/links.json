@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://ceur-ws.org/Vol-4039/paper19.pdf",
+    "label": "ICTCS 2025 \u00b7 Publication \u2197",
+    "section": "Contact",
+    "anchor": "#contact"
+  },
+  {
+    "url": "https://orcid.org/0009-0001-4816-2119",
+    "label": "ORCID \u2197",
+    "section": "Contact",
+    "anchor": "#contact"
+  },
+  {
     "url": "https://drive.google.com/file/d/189W7YA8ieMVIF-pLQ5YEOP7R1dHGe52Q/view?usp=sharing",
     "label": "View certificate \u00b7 purple sector \u2192",
     "section": "Experience",
@@ -22,18 +34,6 @@
     "label": "View on GitHub \u00b7 overtake \u2192",
     "section": "Projects",
     "anchor": "#projects"
-  },
-  {
-    "url": "https://ceur-ws.org/Vol-4039/paper19.pdf",
-    "label": "ICTCS 2025 \u00b7 Publication \u2197",
-    "section": "Contact",
-    "anchor": "#contact"
-  },
-  {
-    "url": "https://orcid.org/0009-0001-4816-2119",
-    "label": "ORCID \u2197",
-    "section": "Contact",
-    "anchor": "#contact"
   },
   {
     "url": "https://arxiv.org/abs/1706.03762",
