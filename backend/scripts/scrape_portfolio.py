@@ -49,6 +49,7 @@ def _build_anchor_map(soup) -> list[tuple]:
     every real id-bearing section/footer/etc. on the page. Title is derived
     purely from the id - see module docstring for why."""
     containers = soup.find_all(ID_CONTAINER_TAGS, id=True)
+    containers += soup.select(".tl-item[id]")
     return [(f"#{c['id']}", plain_label_from_anchor_id(f"#{c['id']}"), c) for c in containers]
 
 
@@ -110,6 +111,19 @@ def scrape() -> tuple[str, list[dict]]:
             if key not in seen_headings:
                 seen_headings.add(key)
                 markdown_lines.append(f"\n## [{section}] {text}\n")
+                # Experience cards: the date badge and tech-stack line live in
+                # a <div>/<span>, which this scraper otherwise skips. Emit them
+                # right after the card's <h4> so they chunk with the right role.
+                if el.name == "h4":
+                    item = el.find_parent(class_="tl-item")
+                    if item:
+                        meta = [
+                            m.get_text(" ", strip=True)
+                            for m in (item.select_one(".paper-badge"), item.select_one(".tl-org"))
+                            if m
+                        ]
+                        if meta:
+                            markdown_lines.append(f"[{section}]({anchor}) " + " | ".join(meta))
         elif el.name in ("p", "li"):
             line = f"[{section}]({anchor}) {text}"
             if line not in seen_lines:
@@ -151,8 +165,6 @@ def main():
 
     portfolio_path.write_text(markdown)
     links_path.write_text(json.dumps(links, indent=2))
-
-   
 
     if changed:
         print("CHANGED")
