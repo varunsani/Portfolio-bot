@@ -65,7 +65,7 @@ from app.services import memory as memory_service  # noqa: E402
 
 CONTENT_DIR = Path(__file__).parent.parent / "content"
 
-RESUME_DRIVE_VIEW_URL = "https://drive.google.com/file/d/1JjJZtAeLVnRYEXLAK_Xa-_nOhYypzAFn/view?usp=sharing"
+RESUME_DRIVE_VIEW_URL = "https://drive.google.com/file/d/1Ph6eFLvnDHkgwp_JrDl4M9dby0dXx-15/view?usp=sharing"
 RESEARCH_PAPER_URL = "https://ceur-ws.org/Vol-4039/paper19.pdf"
 GITHUB_USERNAME = "varunsani"
 
