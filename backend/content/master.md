@@ -5377,7 +5377,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.louvre.fr/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Louvre: Musée du Louvre Official Website Musée du Louvre Official Website Aller au contenu Welcome to the Louvre The museum is open today 9:00 a.m. à 9:00 p.m. Book a ticket Prepare your visit Highlights Zurbarán 1598–1664 Revisit the paintings of Francisco de Zurbarán with this chronological and thematic retrospective
+(Referenced by Varun in 'Beyond') Louvre: Musée du Louvre Official Website Musée du Louvre Official Website Aller au contenu Welcome to the Louvre The museum is open today 9:00 a.m. à 6:00 p.m. Book a ticket Prepare your visit Highlights Zurbarán 1598–1664 Revisit the paintings of Francisco de Zurbarán with this chronological and thematic retrospective
 
 ---
 
@@ -5431,7 +5431,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.louvre.fr/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Louvre: lve into the Louvre Explore Prepare your visit The museum is open today 9:00 a.m à 9:00 p.m. Book a ticket Prepare your visit Book a ticket Prepare your visit
+(Referenced by Varun in 'Beyond') Louvre: lve into the Louvre Explore Prepare your visit The museum is open today 9:00 a.m à 6:00 p.m. Book a ticket Prepare your visit Book a ticket Prepare your visit
 
 ---
 
@@ -5458,7 +5458,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,193 ratings 29,156 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
+(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,237 ratings 29,159 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
 
 ---
 
@@ -5530,7 +5530,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,193 ratings 29,156 reviews 5 stars 202,898 (34%) 4 stars 217,104 (37%) 3 stars 113,668 (19%) 2 stars 34,590 (5%) 1 star 14,933 (2%) Search review text Filters Displaying 1 - 30 of 29,074 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
+(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,237 ratings 29,159 reviews 5 stars 202,915 (34%) 4 stars 217,126 (37%) 3 stars 113,673 (19%) 2 stars 34,590 (5%) 1 star 14,933 (2%) Search review text Filters Displaying 1 - 30 of 29,077 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
 
 ---
 
@@ -5746,7 +5746,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement:  austere and rigorous first half. It just takes a while to get the story rolling favorites Bart Author 1 book 129 followers Follow Follow August 29, 2007 That I can remember, I've never before disliked the start of a book so thoroughly, and by the end, gone on to think so much of it as a complete work. The last 2/3 of this novel are as good as contemporary fiction gets. The first 1/3 is like reading a Jane Austen plot trapped in amber
+(Referenced by Varun in 'Beyond') Atonement:  austere and rigorous first half. It just takes a while to get the story rolling favorites Bart Author 1 book 130 followers Follow Follow August 29, 2007 That I can remember, I've never before disliked the start of a book so thoroughly, and by the end, gone on to think so much of it as a complete work. The last 2/3 of this novel are as good as contemporary fiction gets. The first 1/3 is like reading a Jane Austen plot trapped in amber
 
 ---
 
@@ -7060,7 +7060,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: ary of Congress as being "culturally, historically or aesthetically significant" [ 12 ] Additionally, it was selected as the second-best courtroom drama ever (after 1962's To Kill a Mockingbird ) by the American Film Institute for their AFI's 10 Top 10 list . [ 13 ] Plot [ edit ] On a hot summer day in the New York County Courthouse , an 18-year-old boy characterized as a "slum kid" is being tried for the murder of his abusive father
+(Referenced by Varun in 'Beyond') 12 Angry Men: ary of Congress as being "culturally, historically or aesthetically significant" [ 12 ] Additionally, it was selected as the second-best courtroom drama ever (after 1962's To Kill a Mockingbird ) by the American Film Institute for their AFI's 10 Top 10 list . [ 13 ] Plot [ edit ] On a hot summer day in the New York County Courthouse , the trial has just concluded of an 18-year-old boy, characterized as a "slum kid", who is accused of killing his abusive father
 
 ---
 
@@ -7069,7 +7069,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: haracterized as a "slum kid" is being tried for the murder of his abusive father With the prosecution and defense having rested their cases, the presiding judge instructs the jury that if there is reasonable doubt , they must return a "not guilty" verdict. If found guilty by unanimous verdict, the defendant will receive a mandatory death sentence. At first, the case seems clear
+(Referenced by Varun in 'Beyond') 12 Angry Men: boy, characterized as a "slum kid", who is accused of killing his abusive father The judge instructs the jury that if there is reasonable doubt , they must return a verdict of "not guilty". If found guilty by unanimous verdict, the defendant will receive a mandatory death sentence via the electric chair . At first, the case seems clear
 
 ---
 
@@ -7078,7 +7078,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: efendant will receive a mandatory death sentence. At first, the case seems clear A neighbor who lives opposite testifies to having seen the defendant stab his father, as she lay in bed looking out of her window and through the windows of a passing elevated train into the apartment where the killing took place. A disabled neighbor living below testifies that he heard the defendant threaten to kill his father, then heard the body hitting the floor
+(Referenced by Varun in 'Beyond') 12 Angry Men: mandatory death sentence via the electric chair . At first, the case seems clear A neighbor who lives opposite testifies to having seen the defendant stab his father, as she lay in bed looking out of her window and through the windows of a passing elevated train into the apartment where the killing took place. A disabled neighbor living below testifies that he heard the defendant threaten to kill his father, then heard the body hitting the floor
 
 ---
 
@@ -7105,7 +7105,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: " vote; Juror 9 reveals that he, too, now agrees there should be more discussion Juror 8 argues that the noise of the passing train would have obscured everything the second witness claimed to have overheard. Several jurors question whether the death threat, even if correctly overheard, was simply a figure of speech. Juror 11 doubts that a defendant who was clear-headed enough to wipe the blade of fingerprints would risk returning to the crime scene
+(Referenced by Varun in 'Beyond') 12 Angry Men: " vote; Juror 9 reveals that he, too, now agrees there should be more discussion Juror 8 argues that the noise of the passing train would have obscured everything the second witness claimed to have overheard. Several jurors question whether the death threat, even if correctly overheard, was simply a figure of speech. Juror 11 doubts that a defendant who was clear headed enough to wipe the blade of fingerprints would risk returning to the crime scene
 
 ---
 
@@ -7132,7 +7132,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: otes; the jury is now evenly split. The victim's stab wound was angled downwards Juror 5, who has had personal experience with switchblades, points out that such blades are designed to be thrust upwardly, and that a downward thrust from a shorter, experienced assailant is inconceivable, as it would have required the blade to have been repositioned in the killer's hand. Jurors 7, 12 and 1 change their votes, leaving the jurors split 9:3
+(Referenced by Varun in 'Beyond') 12 Angry Men: otes; the jury is now evenly split. The victim's stab wound was angled downwards Juror 5, who has had personal experience with switchblades, points out that such blades are designed to be thrust upwardly, and that a downward thrust from a shorter, experienced assailant is inconceivable, as it would have required the blade to have been repositioned in the killer's hand. Jurors 7, 12 and 1 change their votes, leaving the jurors  split 9:3
 
 ---
 
@@ -7141,7 +7141,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: ller's hand. Jurors 7, 12 and 1 change their votes, leaving the jurors split 9:3 Juror 10 delivers a prejudiced rant against people from slum backgrounds, and the other jurors distance themselves from him. Juror 4 states that the testimony from the woman who saw the killing from her bed remains incontrovertible evidence, convincing Juror 12 to revert to a guilty vote
+(Referenced by Varun in 'Beyond') 12 Angry Men: ler's hand. Jurors 7, 12 and 1 change their votes, leaving the jurors  split 9:3 Juror 10 delivers a prejudiced rant against people from slum backgrounds, and the other jurors distance themselves from him. Juror 4 states that the testimony from the woman who saw the killing from her bed remains incontrovertible evidence, convincing Juror 12 to revert to a guilty vote
 
 ---
 
@@ -7339,7 +7339,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men:  $380,000 budget....we rehearsed for two weeks before even a thought of shooting Everybody had a firm idea of what he was to say and do." [ 39 ] Rose and Fonda took salary deferrals. [ 3 ] Faith Hubley , later to be known for h
+(Referenced by Varun in 'Beyond') 12 Angry Men:  $380,000 budget....we rehearsed for two weeks before even a thought of shooting Everybody had a firm idea of what he was to say and do." [ 39 ] Rose and Fonda took salary deferrals. [ 3 ] Faith Hubley , later to be known for her Oscar-winnin
 
 ---
 
