@@ -5377,7 +5377,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.louvre.fr/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Louvre: Musée du Louvre Official Website Musée du Louvre Official Website Aller au contenu Welcome to the Louvre The museum is open today 9:00 a.m. à 9:00 p.m. Book a ticket Prepare your visit Highlights Zurbarán 1598–1664 Revisit the paintings of Francisco de Zurbarán with this chronological and thematic retrospective
+(Referenced by Varun in 'Beyond') Louvre: Musée du Louvre Official Website Musée du Louvre Official Website Aller au contenu Welcome to the Louvre The museum is open today 9:00 a.m. à 6:00 p.m. Book a ticket Prepare your visit Highlights Zurbarán 1598–1664 Revisit the paintings of Francisco de Zurbarán with this chronological and thematic retrospective
 
 ---
 
@@ -5431,7 +5431,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.louvre.fr/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Louvre: lve into the Louvre Explore Prepare your visit The museum is open today 9:00 a.m à 9:00 p.m. Book a ticket Prepare your visit Book a ticket Prepare your visit
+(Referenced by Varun in 'Beyond') Louvre: lve into the Louvre Explore Prepare your visit The museum is open today 9:00 a.m à 6:00 p.m. Book a ticket Prepare your visit Book a ticket Prepare your visit
 
 ---
 
@@ -5458,7 +5458,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,283 ratings 29,162 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
+(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,317 ratings 29,165 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
 
 ---
 
@@ -5494,7 +5494,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement:  First published September 20, 2001 Book details & editions Loading... Loading.. About the author Ian McEwan 179 books 20.1k followers Follow Follow 10 highlights in this book Ian McEwan studied at the University of Sussex, where he received a BA degree in English Literature in 1970 and later received his MA degree in English Literature at the University of East Anglia. McEwan's works have earned him worldwide critical acclaim
+(Referenced by Varun in 'Beyond') Atonement:  First published September 20, 2001 Book details & editions Loading... Loading.. About the author Ian McEwan 182 books 20.1k followers Follow Follow 10 highlights in this book Ian McEwan studied at the University of Sussex, where he received a BA degree in English Literature in 1970 and later received his MA degree in English Literature at the University of East Anglia. McEwan's works have earned him worldwide critical acclaim
 
 ---
 
@@ -5530,7 +5530,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,283 ratings 29,162 reviews 5 stars 202,927 (34%) 4 stars 217,147 (37%) 3 stars 113,684 (19%) 2 stars 34,591 (5%) 1 star 14,934 (2%) Search review text Filters Displaying 1 - 30 of 29,080 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
+(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,317 ratings 29,165 reviews 5 stars 202,949 (34%) 4 stars 217,151 (37%) 3 stars 113,691 (19%) 2 stars 34,594 (5%) 1 star 14,932 (2%) Search review text Filters Displaying 1 - 30 of 29,081 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
 
 ---
 
@@ -6178,7 +6178,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: o 's 2014 track "Spotless Mind" and Ariana Grande 's 2024 album Eternal Sunshine Plot [ edit source ] Joel Barish discovers that his estranged ex-girlfriend, Clementine Kruczynski, has undergone a procedure to have her memories of him erased by the suburban Long Island firm Lacuna. Heartbroken, he decides to undergo the same procedure. In preparation, he records a tape recounting his memories of their volatile relationship
+(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: o 's 2014 track "Spotless Mind" and Ariana Grande 's 2024 album Eternal Sunshine Plot [ edit ] Joel Barish discovers that his estranged ex-girlfriend, Clementine Kruczynski, has undergone a procedure to have her memories of him erased by the suburban Long Island firm Lacuna. Heartbroken, he decides to undergo the same procedure. In preparation, he records a tape recounting his memories of their volatile relationship
 
 ---
 
@@ -6241,7 +6241,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: entine receive their Lacuna records from Mary and listen to their tapes together They are shocked by the bitter memories they had of each other and almost separate for good, but finally agree to try again. Cast [ edit source ] Jim Carrey as Joel Barish Kate Winslet as Clementine Kruczynski Kirsten Dunst as Mary Svevo Mark Ruffalo as Stan Fink Tom Wilkinson as Dr
+(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: entine receive their Lacuna records from Mary and listen to their tapes together They are shocked by the bitter memories they had of each other and almost separate for good, but finally agree to try again. Cast [ edit ] Jim Carrey as Joel Barish Kate Winslet as Clementine Kruczynski Kirsten Dunst as Mary Svevo Mark Ruffalo as Stan Fink Tom Wilkinson as Dr
 
 ---
 
@@ -6250,7 +6250,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: zynski Kirsten Dunst as Mary Svevo Mark Ruffalo as Stan Fink Tom Wilkinson as Dr Howard Mierzwiak Elijah Wood as Patrick Wertz Jane Adams as Carrie Eakin David Cross as Rob Eakin Thomas Jay Ryan as Frank Deirdre O'Connell as Hollis Mierzwiak Debbon Ayer as Mrs. Barish Ellen Pompeo as Naomi (deleted scene) Characters and casting [ edit source ] Jim Carrey (top) in 2008, and Kate Winslet in 2007 Charlie Kaufman depicted Joel with some of his own personality traits
+(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: zynski Kirsten Dunst as Mary Svevo Mark Ruffalo as Stan Fink Tom Wilkinson as Dr Howard Mierzwiak Elijah Wood as Patrick Wertz Jane Adams as Carrie Eakin David Cross as Rob Eakin Thomas Jay Ryan as Frank Deirdre O'Connell as Hollis Mierzwiak Debbon Ayer as Mrs. Barish Ellen Pompeo as Naomi (deleted scene) Characters and casting [ edit ] Jim Carrey (top) in 2008, and Kate Winslet in 2007 Charlie Kaufman depicted Joel with some of his own personality traits
 
 ---
 
@@ -6367,7 +6367,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: to Gondry when he suggested Stan be a fan of the Clash and resemble Joe Strummer [ 9 ] Wilkinson reportedly did not enjoy the shooting of the film and clashed with Gondry. [ 9 ] [ 22 ] Seth Rogen had auditioned for the role of Patrick Wertz. [ 23 ] Production [ edit source ] Development [ edit source ] The concept of Eternal Sunshine of the Spotless Mind came from conversations between director Michel Gondry and co-writer Pierre Bismuth in 1998
+(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind: to Gondry when he suggested Stan be a fan of the Clash and resemble Joe Strummer [ 9 ] Wilkinson reportedly did not enjoy the shooting of the film and clashed with Gondry. [ 9 ] [ 22 ] Seth Rogen had auditioned for the role of Patrick Wertz. [ 23 ] Production [ edit ] Development [ edit ] The concept of Eternal Sunshine of the Spotless Mind came from conversations between director Michel Gondry and co-writer Pierre Bismuth in 1998
 
 ---
 
@@ -6439,7 +6439,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind:  the fact that characters could refer in later scenes to already erased memories [ 24 ] Kaufman resolved the first problem by making Joel lucid and able to comment on his memories and solved the second by making the memories degrade instead of immediately erasing, with complete erasure occurring at awakening. [ 24 ] Kaufman's original name for the screenplay was 18 words long, as he had wanted a tit
+(Referenced by Varun in 'Beyond') Eternal Sunshine of the Spotless Mind:  the fact that characters could refer in later scenes to already erased memories [ 24 ] Kaufman resolved the first problem by making Joel lucid and able to comment on his memories and solved the second by making the memories degrade instead of immediately erasing, with complete erasure occurring at awakening. [ 24 ] Kaufman's original name for the screenplay was 18 words long, as he had wanted a title that "you couldn't possibly fit
 
 ---
 
