@@ -5377,7 +5377,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.louvre.fr/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Louvre: Musée du Louvre Official Website Musée du Louvre Official Website Aller au contenu Welcome to the Louvre The museum is open today 9:00 a.m. à 6:00 p.m. Book a ticket Prepare your visit Reservations required In order to ensure the most enjoyable visit for everyone, reservations are required from 19 December 2026 to 4 January 2027
+(Referenced by Varun in 'Beyond') Louvre: Musée du Louvre Official Website Musée du Louvre Official Website Aller au contenu Welcome to the Louvre The museum is open today 9:00 a.m. à 9:00 p.m. Book a ticket Prepare your visit Reservations required In order to ensure the most enjoyable visit for everyone, reservations are required from 19 December 2026 to 4 January 2027
 
 ---
 
@@ -5440,7 +5440,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.louvre.fr/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Louvre: lve into the Louvre Explore Prepare your visit The museum is open today 9:00 a.m à 6:00 p.m. Book a ticket Prepare your visit Book a ticket Prepare your visit
+(Referenced by Varun in 'Beyond') Louvre: lve into the Louvre Explore Prepare your visit The museum is open today 9:00 a.m à 9:00 p.m. Book a ticket Prepare your visit Book a ticket Prepare your visit
 
 ---
 
@@ -5458,7 +5458,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.rijksmuseum.nl/en  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Rijksmuseum: t FOUNDER MAIN PARTNERS Rijksmuseum Visit the highlights. Book your ticket today Home of The Night Watch, Home of The Milkmaid, Home of Dutch Masterpieces OPEN TODAY Christmas Holiday Explore the museum together Free entrance up to 18 years Willem de Kooning at work till 17 January 2027 Last chance Festive gift ideas Available now in the Rijksmuseum Shop Discover the collection Rembrandt van Rijn Artist Johannes Vermeer Artist Vincent van Gogh Artist Thérèse Schwartze Artist The dolls' house of Petronella Oortman Artwork 'Isabella' Historical figure Shiva Nataraja Artwork Still lifes Genre Maria van Oosterwijck Artist Delftware Special collection Ed van der Elsken Artist Document Netherlands: New Energy till 17 January 2027 Now on view In the Rijksmuseum print cabinets till 31 May 2027 Now on view Support the Rijksmuseum Together for art and history
+(Referenced by Varun in 'Beyond') Rijksmuseum: t FOUNDER MAIN PARTNERS Rijksmuseum Visit the highlights. Book your ticket today Home of The Night Watch, Home of The Milkmaid, Home of Dutch Masterpieces OPEN TODAY Christmas Holiday Explore the museum together Free entrance up to 18 years Willem de Kooning at work till 17 January 2027 Last chance Festive gift ideas Available now in the Rijksmuseum Shop Discover the collection Rembrandt van Rijn Artist Johannes Vermeer Artist Vincent van Gogh Artist Thérèse Schwartze Artist The dolls' house of Petronella Oortman Artwork 'Isabella' Historical figure Shiva Nataraja Artwork Still lifes Genre Maria van Oosterwijck Artist Delftware Special collection Ed van der Elsken Artist Document Netherlands: New Energy till 17 January 2027 Now on view Rijksmuseum receives donation of works by Fiep Westendorp Jip, Janneke and Pluk forever in our collection NEWS Support the Rijksmuseum Together for art and history
 
 ---
 
@@ -5467,7 +5467,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,583 ratings 29,194 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
+(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,634 ratings 29,200 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
 
 ---
 
@@ -5539,7 +5539,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,583 ratings 29,194 reviews 5 stars 203,013 (34%) 4 stars 217,285 (37%) 3 stars 113,739 (19%) 2 stars 34,603 (5%) 1 star 14,943 (2%) Search review text Filters Displaying 1 - 30 of 29,107 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
+(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,634 ratings 29,200 reviews 5 stars 203,025 (34%) 4 stars 217,310 (37%) 3 stars 113,749 (19%) 2 stars 34,606 (5%) 1 star 14,944 (2%) Search review text Filters Displaying 1 - 30 of 29,113 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
 
 ---
 
@@ -5647,7 +5647,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement:  imply that all post-modernism is trickery. This is a great and heart-felt novel This entire review has been hidden because of spoilers. Show full review if-research-were-romance too-sexy-for-maiden-aunts Sarah Author 5 books 684 followers Follow Follow November 15, 2007 In World War II England, 13-year-old Briony Tallis misinterprets her older sister’s love affair with their family’s gardener to be something much worse than what it is
+(Referenced by Varun in 'Beyond') Atonement:  imply that all post-modernism is trickery. This is a great and heart-felt novel This entire review has been hidden because of spoilers. Show full review if-research-were-romance too-sexy-for-maiden-aunts Sarah Author 5 books 683 followers Follow Follow November 15, 2007 In World War II England, 13-year-old Briony Tallis misinterprets her older sister’s love affair with their family’s gardener to be something much worse than what it is
 
 ---
 
