@@ -5467,7 +5467,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,725 ratings 29,214 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
+(Referenced by Varun in 'Beyond') Atonement: Atonement by Ian McEwan | Goodreads Jump to ratings and reviews Want to Read Rate this book Atonement Ian McEwan 3.96 583,781 ratings 29,217 reviews Want to Read Rate this book Alternate cover edition of ISBN 9780385721790 Ian McEwan's symphonic novel of love and war, childhood and class, guilt and forgiveness provides all the satisfaction of a brilliant narrative and the provocation we have come to expect from this master of English prose
 
 ---
 
@@ -5539,7 +5539,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://www.goodreads.com/book/show/6867.Atonement  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,725 ratings 29,214 reviews 5 stars 203,059 (34%) 4 stars 217,356 (37%) 3 stars 113,762 (19%) 2 stars 34,607 (5%) 1 star 14,941 (2%) Search review text Filters Displaying 1 - 30 of 29,127 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
+(Referenced by Varun in 'Beyond') Atonement: McEwan was also named Reader's Digest Author of the Year. McEwan lives in London Ratings & Reviews What do you think? Rate this book Write a Review Friends & Following Create a free account to discover what your friends think of this book! Community Reviews 3.96 583,781 ratings 29,217 reviews 5 stars 203,066 (34%) 4 stars 217,392 (37%) 3 stars 113,773 (19%) 2 stars 34,608 (5%) 1 star 14,942 (2%) Search review text Filters Displaying 1 - 30 of 29,130 reviews Manny Author 62 books 16.6k followers Follow Follow December 6, 2008 There are many reviews already of this book, and I did wonder whether the world needed any more
 
 ---
 
@@ -7186,7 +7186,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men:  leave the courthouse, Jurors 8 and 9 briefly exchange names before parting ways Cast [ edit ] The film's trailer Juror Actor Description 1 Martin Balsam The foreman; a calm and methodical assistant high school football coach. 2 John Fiedler A meek and unpretentious bank teller who is easily flustered, but eventually stands up for himself. 3 Lee J
+(Referenced by Varun in 'Beyond') 12 Angry Men:  leave the courthouse, Jurors 8 and 9 briefly exchange names before parting ways Cast [ edit ] The film's trailer Juror Actor Description 1 Martin Balsam The foreman; a calm and methodical assistant high school football coach. 2 John Fiedler A meek and awkward bank teller who eventually stands up for himself. 3 Lee J. Cobb A loud, hot-tempered owner of a messenger service who is estranged from his son; the most passionate advocate of a "guilty" verdict. 4 E. G
 
 ---
 
@@ -7195,7 +7195,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: nk teller who is easily flustered, but eventually stands up for himself. 3 Lee J Cobb A loud, hot-tempered owner of a messenger service who is estranged from his son; the most passionate advocate of a "guilty" verdict. 4 E. G. Marshall An unflappable, conscientious, and analytical stockbroker who is concerned only with facts, not opinions. 5 Jack Klugman A Baltimore Orioles fan who grew up in a violent slum, and is sensitive to bigotry towards "slum kids"
+(Referenced by Varun in 'Beyond') 12 Angry Men: tranged from his son; the most passionate advocate of a "guilty" verdict. 4 E. G Marshall An unflappable, conscientious, and analytical stockbroker who is concerned only with facts, not opinions. 5 Jack Klugman A Baltimore Orioles fan who grew up in a violent slum, and is sensitive to bigotry towards "slum kids". 6 Edward Binns A tough but principled and courteous house painter who stands up to others, especially over the elderly being verbally abused
 
 ---
 
@@ -7204,7 +7204,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: n who grew up in a violent slum, and is sensitive to bigotry towards "slum kids" 6 Edward Binns A tough but principled and courteous house painter who stands up to others, especially over the elderly being verbally abused. 7 Jack Warden An impatient and wisecracking salesman who is more concerned about the Yankees game he is missing than the case
+(Referenced by Varun in 'Beyond') 12 Angry Men: inter who stands up to others, especially over the elderly being verbally abused 7 Jack Warden An impatient and wisecracking salesman who is more concerned about the Yankees game he is missing than the case. 8 Henry Fonda A humane, justice-seeking architect and father of three; initially, the only one to question the evidence and vote "not guilty". The closing scene reveals his surname is 'Davis'
 
 ---
 
@@ -7213,7 +7213,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men: alesman who is more concerned about the Yankees game he is missing than the case 8 Henry Fonda A humane, justice-seeking architect and father of three; initially, the only one to question the evidence and vote "not guilty". The closing scene reveals his surname is 'Davis'. 9 Joseph Sweeney A thoughtful and intelligent elderly man who is highly observant of the witnesses' behaviors and their possible motivations. The closing scene reveals his surname is 'McCardle'
+(Referenced by Varun in 'Beyond') 12 Angry Men: evidence and vote "not guilty". The closing scene reveals his surname is 'Davis' 9 Joseph Sweeney A thoughtful and intelligent elderly man who is highly observant of the witnesses' behaviors and their possible motivations. The closing scene reveals his surname is 'McCardle'. 10 Ed Begley A pushy, loud-mouthed and xenophobic garage owner
 
 ---
 
@@ -7222,7 +7222,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men:  their possible motivations. The closing scene reveals his surname is 'McCardle' 10 Ed Begley A pushy, loud-mouthed and xenophobic garage owner. 11 George Voskovec A polite European watchmaker and naturalized American citizen who demonstrates strong respect for democratic values such as due process . 12 Robert Webber An indecisive and easily distracted advertising executive
+(Referenced by Varun in 'Beyond') 12 Angry Men: me is 'McCardle'. 10 Ed Begley A pushy, loud-mouthed and xenophobic garage owner 11 George Voskovec A polite European watchmaker and naturalized American citizen who demonstrates strong respect for democratic values such as due process . 12 Robert Webber An indecisive and easily distracted advertising executive
 
 ---
 
@@ -7348,7 +7348,7 @@ TECHNOCOLOABS SOFTWARES PVT.LTD    CIN: U72900MP2020PTC052601
 **Source:** external_link  |  **Anchor:** #beyond
 **URL:** https://en.wikipedia.org/wiki/12_Angry_Men  |  **Project ID:** none
 
-(Referenced by Varun in 'Beyond') 12 Angry Men:  $380,000 budget....we rehearsed for two weeks before even a thought of shooting Everybody had a firm idea of what he was to say and do." [ 39 ] Rose and Fonda took salary deferrals. [ 3 ] Faith Hubley , later to be known for her Oscar-winnin
+(Referenced by Varun in 'Beyond') 12 Angry Men:  $380,000 budget....we rehearsed for two weeks before even a thought of shooting Everybody had a firm idea of what he was to say and do." [ 39 ] Rose and Fonda took salary deferrals. [ 3 ] Faith Hubley , later to be known for her Oscar-winning animated efforts with spouse
 
 ---
 
